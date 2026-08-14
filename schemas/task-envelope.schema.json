@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aletheia bounded task envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_type", "schema_version", "id", "from", "to", "objective", "inputs", "constraints", "deliverables", "write_scope", "budget", "completion_gate"],
+  "properties": {
+    "record_type": {"const": "task"},
+    "schema_version": {"const": 1},
+    "id": {"type": "string"},
+    "from": {"const": "coordinator"},
+    "to": {"enum": ["idea-generator", "executor", "reviewer", "validator", "red-team"]},
+    "objective": {"type": "string", "minLength": 1},
+    "inputs": {"type": "array", "items": {"type": "string"}},
+    "constraints": {"type": "array", "items": {"type": "string"}},
+    "deliverables": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "write_scope": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "budget": {"type": "object", "required": ["wall_clock_seconds", "maximum_runs"]},
+    "completion_gate": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+  }
+}

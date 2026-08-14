@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aletheia evidence record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_type", "schema_version", "id", "source_ids", "claim", "evidence_tier", "scope", "limitations", "verifier", "status"],
+  "properties": {
+    "record_type": {"const": "evidence"},
+    "schema_version": {"const": 1},
+    "id": {"type": "string"},
+    "source_ids": {"type": "array", "items": {"type": "string"}},
+    "claim": {"type": "string", "minLength": 1},
+    "evidence_tier": {"enum": ["exploratory", "preliminary", "replicated", "certificate_checked", "formally_verified", "inconclusive", "invalid"]},
+    "scope": {"type": "object"},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "verifier": {"type": ["string", "null"]},
+    "status": {"type": "string"}
+  }
+}

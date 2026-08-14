@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aletheia run manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type", "schema_version", "id", "experiment_id", "status",
+    "code", "environment", "inputs", "timing", "resources", "result",
+    "artifacts"
+  ],
+  "properties": {
+    "record_type": {"const": "run_manifest"},
+    "schema_version": {"const": 1},
+    "id": {"type": "string"},
+    "experiment_id": {"type": "string"},
+    "status": {"enum": ["completed_valid", "completed_invalid", "failed_infrastructure", "failed_implementation", "resource_exhaustion", "cancelled_by_budget"]},
+    "code": {"type": "object", "required": ["commit", "dirty", "command"]},
+    "environment": {"type": "object"},
+    "inputs": {"type": "object", "required": ["instance_id", "seed", "parameters"]},
+    "timing": {"type": "object", "required": ["started_at", "finished_at", "wall_seconds"]},
+    "resources": {"type": "object", "required": ["peak_rss_bytes", "cpu_seconds"]},
+    "result": {"type": "object", "required": ["metrics", "valid", "invalid_reason"]},
+    "artifacts": {"type": "object"}
+  }
+}

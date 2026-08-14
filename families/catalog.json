@@ -1,0 +1,441 @@
+{
+  "catalog_type": "hard_problem_families",
+  "schema_version": 1,
+  "title": "Aletheia hard-problem catalog",
+  "coverage": "representative-not-exhaustive",
+  "claim_boundary": "This catalog names research targets and problem families. Listing an entry does not claim that the problem is unsolved, solved, easy on every distribution, or implemented by Aletheia.",
+  "entries": [
+    {
+      "id": "complexity-p-vs-np",
+      "name": "P versus NP",
+      "category": "complexity-theory",
+      "problem_kind": "complexity-class separation",
+      "research_lanes": ["proof-oriented", "formalization", "proof-complexity"],
+      "hardness_basis": "major open separation problem",
+      "recommended_first_artifact": "formal statement with explicit quantifiers and lower-bound target"
+    },
+    {
+      "id": "complexity-np-vs-co-np",
+      "name": "NP versus coNP",
+      "category": "complexity-theory",
+      "problem_kind": "complexity-class separation",
+      "research_lanes": ["proof-oriented", "formalization"],
+      "hardness_basis": "major open separation problem",
+      "recommended_first_artifact": "certificate and proof-system comparison"
+    },
+    {
+      "id": "complexity-p-vs-bpp",
+      "name": "P versus BPP",
+      "category": "complexity-theory",
+      "problem_kind": "randomized complexity",
+      "research_lanes": ["proof-oriented", "algorithmic"],
+      "hardness_basis": "derandomization and complexity-class separation",
+      "recommended_first_artifact": "explicit resource model and randomized baseline"
+    },
+    {
+      "id": "complexity-eth",
+      "name": "Exponential Time Hypothesis",
+      "category": "complexity-theory",
+      "problem_kind": "fine-grained conjecture",
+      "research_lanes": ["proof-oriented", "algorithmic"],
+      "hardness_basis": "conditional lower-bound foundation",
+      "recommended_first_artifact": "reduction-preserving parameterized benchmark"
+    },
+    {
+      "id": "complexity-seth",
+      "name": "Strong Exponential Time Hypothesis",
+      "category": "complexity-theory",
+      "problem_kind": "fine-grained conjecture",
+      "research_lanes": ["proof-oriented", "algorithmic"],
+      "hardness_basis": "conditional lower-bound foundation",
+      "recommended_first_artifact": "exact exponent accounting against SAT baselines"
+    },
+    {
+      "id": "complexity-circuit-lower-bounds",
+      "name": "Superpolynomial circuit lower bounds",
+      "category": "complexity-theory",
+      "problem_kind": "lower-bound construction",
+      "research_lanes": ["proof-oriented", "formalization", "proof-complexity"],
+      "hardness_basis": "barrier-rich lower-bound problem",
+      "recommended_first_artifact": "explicit circuit model and nearby-object control"
+    },
+    {
+      "id": "complexity-unique-games",
+      "name": "Unique Games Conjecture and approximation thresholds",
+      "category": "complexity-theory",
+      "problem_kind": "hardness-of-approximation",
+      "research_lanes": ["proof-oriented", "algorithmic"],
+      "hardness_basis": "gap-preserving reductions and approximation limits",
+      "recommended_first_artifact": "gap instance generator with soundness verifier"
+    },
+    {
+      "id": "complexity-matrix-multiplication",
+      "name": "Matrix multiplication exponent",
+      "category": "complexity-theory",
+      "problem_kind": "algebraic complexity optimization",
+      "research_lanes": ["algorithmic", "proof-oriented"],
+      "hardness_basis": "asymptotic exponent and tensor-rank bottleneck",
+      "recommended_first_artifact": "operation model and independently checked tensor decomposition"
+    },
+    {
+      "id": "combinatorics-sat",
+      "name": "Boolean satisfiability",
+      "category": "combinatorics",
+      "problem_kind": "decision/search",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "formalization"],
+      "hardness_basis": "NP-complete worst-case search with strong distribution effects",
+      "recommended_first_artifact": "solver family adapter with certificate checker"
+    },
+    {
+      "id": "combinatorics-counting-sat",
+      "name": "#SAT and approximate model counting",
+      "category": "combinatorics",
+      "problem_kind": "counting",
+      "research_lanes": ["algorithmic", "empirical-algorithm"],
+      "hardness_basis": "#P-complete exact counting and approximation tradeoffs",
+      "recommended_first_artifact": "small-instance exact oracle and error-bound report"
+    },
+    {
+      "id": "combinatorics-csp",
+      "name": "Constraint satisfaction problems",
+      "category": "combinatorics",
+      "problem_kind": "decision/optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm"],
+      "hardness_basis": "broad family containing tractable and hard regimes",
+      "recommended_first_artifact": "parameterized instance generator and tractability map"
+    },
+    {
+      "id": "combinatorics-graph-coloring",
+      "name": "Graph coloring",
+      "category": "combinatorics",
+      "problem_kind": "decision/optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "NP-hard optimization with structural and random regimes",
+      "recommended_first_artifact": "coloring certificate plus exact small-graph oracle"
+    },
+    {
+      "id": "combinatorics-clique",
+      "name": "Maximum clique",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm"],
+      "hardness_basis": "NP-hard optimization and parameterized complexity",
+      "recommended_first_artifact": "clique witness and independent upper-bound certificate"
+    },
+    {
+      "id": "combinatorics-independent-set",
+      "name": "Maximum independent set",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm"],
+      "hardness_basis": "NP-hard optimization with graph-family variation",
+      "recommended_first_artifact": "witness verifier and exact oracle for bounded size"
+    },
+    {
+      "id": "combinatorics-vertex-cover",
+      "name": "Minimum vertex cover",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "parameterized"],
+      "hardness_basis": "NP-hard general case with useful fixed-parameter structure",
+      "recommended_first_artifact": "cover witness and parameterized baseline"
+    },
+    {
+      "id": "combinatorics-set-cover",
+      "name": "Set cover and hitting set",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "NP-hard optimization and approximation threshold",
+      "recommended_first_artifact": "cover certificate with approximation-ratio accounting"
+    },
+    {
+      "id": "combinatorics-hamiltonian-cycle",
+      "name": "Hamiltonian cycle",
+      "category": "combinatorics",
+      "problem_kind": "decision/search",
+      "research_lanes": ["algorithmic", "formalization"],
+      "hardness_basis": "NP-complete global graph constraint",
+      "recommended_first_artifact": "cycle witness and exhaustive small-graph control"
+    },
+    {
+      "id": "combinatorics-tsp",
+      "name": "Traveling salesperson problem",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm"],
+      "hardness_basis": "NP-hard optimization with strong practical solvers",
+      "recommended_first_artifact": "tour witness, lower bound, and optimality-gap report"
+    },
+    {
+      "id": "combinatorics-steiner-tree",
+      "name": "Steiner tree",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "parameterized"],
+      "hardness_basis": "NP-hard network design with parameterized regimes",
+      "recommended_first_artifact": "tree witness and exact oracle on terminal-bounded instances"
+    },
+    {
+      "id": "combinatorics-max-cut",
+      "name": "Maximum cut",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "NP-hard optimization with approximation algorithms",
+      "recommended_first_artifact": "cut witness and independently recomputed objective"
+    },
+    {
+      "id": "combinatorics-scheduling",
+      "name": "Machine scheduling",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm"],
+      "hardness_basis": "many NP-hard variants with practical structure",
+      "recommended_first_artifact": "schedule verifier with feasibility and objective separation"
+    },
+    {
+      "id": "combinatorics-bin-packing",
+      "name": "Bin packing",
+      "category": "combinatorics",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "NP-hard packing with asymptotic and practical gaps",
+      "recommended_first_artifact": "packing certificate and lower-bound ledger"
+    },
+    {
+      "id": "combinatorics-subset-sum",
+      "name": "Subset sum and knapsack",
+      "category": "combinatorics",
+      "problem_kind": "decision/optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "number-theory"],
+      "hardness_basis": "NP-hard search with density-sensitive algorithms",
+      "recommended_first_artifact": "witness checker and density-controlled generator"
+    },
+    {
+      "id": "combinatorics-permanent",
+      "name": "Permanent computation",
+      "category": "combinatorics",
+      "problem_kind": "counting",
+      "research_lanes": ["algorithmic", "proof-oriented"],
+      "hardness_basis": "#P-hard counting with approximation questions",
+      "recommended_first_artifact": "exact small-matrix oracle and signed-error accounting"
+    },
+    {
+      "id": "number-theory-integer-factorization",
+      "name": "Integer factorization",
+      "category": "number-theory",
+      "problem_kind": "search",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "large-instance arithmetic search with no known classical polynomial algorithm",
+      "recommended_first_artifact": "factor certificate and matched-size baseline accounting"
+    },
+    {
+      "id": "number-theory-discrete-logarithm",
+      "name": "Discrete logarithm",
+      "category": "number-theory",
+      "problem_kind": "search",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "group-structure-dependent search problem",
+      "recommended_first_artifact": "solution certificate and generic-baseline comparison"
+    },
+    {
+      "id": "number-theory-diophantine-equations",
+      "name": "Diophantine equations",
+      "category": "number-theory",
+      "problem_kind": "existence/search",
+      "research_lanes": ["algorithmic", "proof-oriented", "counterexample-search"],
+      "hardness_basis": "undecidable general landscape with deep decidable subclasses",
+      "recommended_first_artifact": "explicit equation family and witness or obstruction checker"
+    },
+    {
+      "id": "algebra-polynomial-systems",
+      "name": "Polynomial system solving",
+      "category": "algebra",
+      "problem_kind": "symbolic-solving",
+      "research_lanes": ["algorithmic", "formalization", "proof-oriented"],
+      "hardness_basis": "dimension, degree, and coefficient-growth bottlenecks",
+      "recommended_first_artifact": "solution certificate with residual and multiplicity checks"
+    },
+    {
+      "id": "algebra-grobner-bases",
+      "name": "Gröbner basis computation",
+      "category": "algebra",
+      "problem_kind": "symbolic-computation",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "degree and intermediate-expression explosion",
+      "recommended_first_artifact": "basis verifier and coefficient-growth profile"
+    },
+    {
+      "id": "algebra-tensor-rank",
+      "name": "Tensor rank and border rank",
+      "category": "algebra",
+      "problem_kind": "optimization/decomposition",
+      "research_lanes": ["algorithmic", "proof-oriented", "formalization"],
+      "hardness_basis": "nonconvex decomposition and algebraic complexity",
+      "recommended_first_artifact": "decomposition witness plus independent lower bound"
+    },
+    {
+      "id": "geometry-existential-theory-of-reals",
+      "name": "Existential theory of the reals",
+      "category": "geometry",
+      "problem_kind": "decision",
+      "research_lanes": ["algorithmic", "formalization", "proof-oriented"],
+      "hardness_basis": "real-algebraic quantifier elimination and topology",
+      "recommended_first_artifact": "semialgebraic instance with exact sign certificate"
+    },
+    {
+      "id": "geometry-motion-planning",
+      "name": "Motion planning and configuration-space search",
+      "category": "geometry",
+      "problem_kind": "reachability/optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "formalization"],
+      "hardness_basis": "high-dimensional obstacles and topology",
+      "recommended_first_artifact": "collision checker and path certificate"
+    },
+    {
+      "id": "lattices-svp",
+      "name": "Shortest vector problem",
+      "category": "lattices",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "dimension-dependent geometry-of-numbers search",
+      "recommended_first_artifact": "short-vector witness and lower-bound or gap accounting"
+    },
+    {
+      "id": "lattices-cvp",
+      "name": "Closest vector problem",
+      "category": "lattices",
+      "problem_kind": "optimization/search",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "nearest-point search with approximation tradeoffs",
+      "recommended_first_artifact": "distance certificate and exact low-dimensional oracle"
+    },
+    {
+      "id": "optimization-integer-programming",
+      "name": "Integer programming",
+      "category": "optimization",
+      "problem_kind": "optimization",
+      "research_lanes": ["algorithmic", "empirical-algorithm", "proof-oriented"],
+      "hardness_basis": "NP-hard discrete optimization with strong solver engineering",
+      "recommended_first_artifact": "feasible solution, bound, and optimality-gap record"
+    },
+    {
+      "id": "logic-theorem-proving",
+      "name": "Automated theorem proving",
+      "category": "logic",
+      "problem_kind": "proof search",
+      "research_lanes": ["proof-oriented", "formalization", "empirical-algorithm"],
+      "hardness_basis": "search-space explosion and proof certificate complexity",
+      "recommended_first_artifact": "proof object accepted by an independent kernel"
+    },
+    {
+      "id": "logic-proof-complexity",
+      "name": "Proof complexity lower bounds",
+      "category": "logic",
+      "problem_kind": "lower-bound construction",
+      "research_lanes": ["proof-oriented", "formalization"],
+      "hardness_basis": "connection to circuit and complexity lower bounds",
+      "recommended_first_artifact": "formal proof system and explicit hard tautology family"
+    },
+    {
+      "id": "logic-word-problem-groups",
+      "name": "Word problem for groups",
+      "category": "logic-and-algebra",
+      "problem_kind": "decision",
+      "research_lanes": ["proof-oriented", "algorithmic", "counterexample-search"],
+      "hardness_basis": "undecidable general case with varied decidable subclasses",
+      "recommended_first_artifact": "presentation family and normal-form verifier"
+    },
+    {
+      "id": "logic-tiling",
+      "name": "Tiling and domino problems",
+      "category": "logic-and-computability",
+      "problem_kind": "existence/undecidability",
+      "research_lanes": ["proof-oriented", "formalization", "counterexample-search"],
+      "hardness_basis": "local rules encoding global and undecidable behavior",
+      "recommended_first_artifact": "finite patch checker and explicit boundary statement"
+    },
+    {
+      "id": "analysis-navier-stokes",
+      "name": "Navier–Stokes existence and smoothness",
+      "category": "analysis",
+      "problem_kind": "open existence/regularity problem",
+      "research_lanes": ["proof-oriented", "formalization", "numerical-exploration"],
+      "hardness_basis": "nonlinear PDE regularity and singularity control",
+      "recommended_first_artifact": "precise function-space statement and numerical-control protocol"
+    },
+    {
+      "id": "number-theory-riemann-hypothesis",
+      "name": "Riemann hypothesis",
+      "category": "number-theory",
+      "problem_kind": "open conjecture",
+      "research_lanes": ["proof-oriented", "formalization", "counterexample-search"],
+      "hardness_basis": "global zero distribution of the zeta function",
+      "recommended_first_artifact": "finite verification boundary separated from universal claim"
+    },
+    {
+      "id": "number-theory-goldbach",
+      "name": "Goldbach-type conjectures",
+      "category": "number-theory",
+      "problem_kind": "open conjecture",
+      "research_lanes": ["proof-oriented", "counterexample-search", "algorithmic"],
+      "hardness_basis": "global additive-prime structure",
+      "recommended_first_artifact": "checked finite range with explicit unresolved tail"
+    },
+    {
+      "id": "number-theory-collatz",
+      "name": "Collatz conjecture",
+      "category": "dynamical-number-theory",
+      "problem_kind": "open conjecture",
+      "research_lanes": ["proof-oriented", "counterexample-search", "algorithmic"],
+      "hardness_basis": "unbounded discrete dynamical behavior",
+      "recommended_first_artifact": "trajectory certificate and stopping-time distribution"
+    },
+    {
+      "id": "number-theory-abc",
+      "name": "abc conjecture and effective forms",
+      "category": "number-theory",
+      "problem_kind": "open conjecture",
+      "research_lanes": ["proof-oriented", "formalization", "counterexample-search"],
+      "hardness_basis": "deep Diophantine height and radical inequalities",
+      "recommended_first_artifact": "exact inequality statement with normalization and data boundary"
+    },
+    {
+      "id": "arithmetic-birch-swinnerton-dyer",
+      "name": "Birch and Swinnerton-Dyer conjecture",
+      "category": "arithmetic-geometry",
+      "problem_kind": "open conjecture",
+      "research_lanes": ["proof-oriented", "formalization", "computational-exploration"],
+      "hardness_basis": "rank, analytic behavior, and arithmetic invariants",
+      "recommended_first_artifact": "family-restricted computation with certified invariants"
+    },
+    {
+      "id": "geometry-hodge",
+      "name": "Hodge conjecture",
+      "category": "geometry",
+      "problem_kind": "open conjecture",
+      "research_lanes": ["proof-oriented", "formalization"],
+      "hardness_basis": "algebraic cycles and cohomological structure",
+      "recommended_first_artifact": "explicit variety family and cycle-class computation"
+    },
+    {
+      "id": "physics-yang-mills",
+      "name": "Yang–Mills existence and mass gap",
+      "category": "mathematical-physics",
+      "problem_kind": "open existence problem",
+      "research_lanes": ["proof-oriented", "formalization", "numerical-exploration"],
+      "hardness_basis": "constructive quantum field theory and spectral gap",
+      "recommended_first_artifact": "regularized model with limit and error obligations"
+    },
+    {
+      "id": "computability-halting",
+      "name": "Halting and undecidability boundaries",
+      "category": "computability",
+      "problem_kind": "undecidability",
+      "research_lanes": ["proof-oriented", "formalization"],
+      "hardness_basis": "provable impossibility of a universal decision procedure",
+      "recommended_first_artifact": "reduction and precisely delimited decidable subclass"
+    }
+  ]
+}

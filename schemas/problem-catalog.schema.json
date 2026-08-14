@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aletheia problem-family catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["catalog_type", "schema_version", "title", "coverage", "claim_boundary", "entries"],
+  "properties": {
+    "catalog_type": {"const": "hard_problem_families"},
+    "schema_version": {"const": 1},
+    "title": {"type": "string", "minLength": 1},
+    "coverage": {"const": "representative-not-exhaustive"},
+    "claim_boundary": {"type": "string", "minLength": 1},
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "category", "problem_kind", "research_lanes", "hardness_basis", "recommended_first_artifact"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)+$"},
+          "name": {"type": "string", "minLength": 1},
+          "category": {"type": "string", "minLength": 1},
+          "problem_kind": {"type": "string", "minLength": 1},
+          "research_lanes": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "hardness_basis": {"type": "string", "minLength": 1},
+          "recommended_first_artifact": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

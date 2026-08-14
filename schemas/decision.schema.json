@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aletheia Coordinator decision",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_type", "schema_version", "id", "decision", "rationale", "evidence_ids", "scope", "next_action", "recorded_at", "recorded_by"],
+  "properties": {
+    "record_type": {"const": "decision"},
+    "schema_version": {"const": 1},
+    "id": {"type": "string"},
+    "decision": {"enum": ["approve", "replicate", "expand", "refine", "support", "weaken", "reject-scoped", "pause", "supersede"]},
+    "rationale": {"type": "string", "minLength": 1},
+    "evidence_ids": {"type": "array", "items": {"type": "string"}},
+    "scope": {"type": "object", "required": ["tested", "not_established"]},
+    "next_action": {"type": "string", "minLength": 1},
+    "recorded_at": {"type": "string", "minLength": 1},
+    "recorded_by": {"type": "string", "minLength": 1}
+  }
+}

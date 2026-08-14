@@ -1,0 +1,20 @@
+{
+  "baseline": null,
+  "created_at": "2026-08-14T00:33:17+00:00",
+  "distributions": [
+    "structured"
+  ],
+  "domain": "algorithms",
+  "falsification_criterion": null,
+  "id": "RQ-ALGORITHMS-d2b724",
+  "problem_type": "empirical-algorithm",
+  "record_type": "research_question",
+  "scaling_parameter": "input_size",
+  "schema_version": 1,
+  "scope_limits": [],
+  "statement": "When does a solver avoid worst-case behavior?",
+  "status": "open",
+  "success_criterion": null,
+  "supersedes": null,
+  "title": "When does a solver avoid worst-case behavior?"
+}

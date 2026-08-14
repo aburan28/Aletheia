@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.DS_Store
+
+# Local run output; durable artifacts belong under research/ and are reviewed.
+.aletheia-local/
+research/runs/*/stdout.txt
+research/runs/*/stderr.txt
